@@ -1,1 +1,1 @@
-<p style="text-align: center;"> &copy; Sayantan Ghosh. All Rights Reserved. | [&nbsp;<a href="https://sites.google.com/site/structurepredictiontools/policy">Policy</a>&nbsp;]</p>
+<p style="text-align: center;"> &copy; Sayantan Ghosh. All Rights Reserved. | [&nbsp;<a href="https://sites.google.com/site/structurepredictiontools/policy">Project Policy</a>&nbsp;]</p>
