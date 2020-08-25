@@ -1,0 +1,1 @@
+<p style="text-align: center;"> &copy; Sayantan Ghosh. All Rights Reserved. | [Policy](https://sites.google.com/site/structurepredictiontools/policy)</p>
